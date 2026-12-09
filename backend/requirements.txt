@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+scikit-learn
+pandas
+numpy
+tensorflow
+sentence-transformers
+faiss-cpu
+google-genai
+python-dotenv
+pydantic
