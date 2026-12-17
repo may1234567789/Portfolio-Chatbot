@@ -3,7 +3,7 @@ uvicorn[standard]
 scikit-learn
 pandas
 numpy
-tensorflow
+torch
 sentence-transformers
 faiss-cpu
 google-genai
