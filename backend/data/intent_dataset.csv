@@ -1,0 +1,32 @@
+
+text,intent
+What is your name,personal
+Tell me about yourself,personal
+Who are you,personal
+Introduce yourself,personal
+Tell me about your background,personal
+What is your education,education
+Which university do you attend,education
+What degree are you pursuing,education
+Tell me about your academic background,education
+What are your qualifications,education
+What programming languages do you know,skills
+Do you know Python,skills
+Which frameworks have you used,skills
+What are your technical skills,skills
+Do you know machine learning,skills
+Explain your projects,projects
+Tell me about SentinelAI,projects
+What is your AI Firewall project,projects
+Show me your Python projects,projects
+Tell me about your process monitoring system,projects
+Have you completed any internships,experience
+Tell me about your work experience,experience
+What practical experience do you have,experience
+Have you worked on real world projects,experience
+What experience do you have with AI,experience
+How can I contact you,contact
+What is your email address,contact
+Where can I find your GitHub,contact
+Share your LinkedIn profile,contact
+How can I connect with you,contact
