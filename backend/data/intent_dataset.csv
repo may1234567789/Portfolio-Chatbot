@@ -30,3 +30,19 @@ What is your email address,contact
 Where can I find your GitHub,contact
 Share your LinkedIn profile,contact
 How can I connect with you,contact
+text,intent
+Tell me about yourself,personal
+Tell me something about yourself,personal
+Can you introduce yourself,personal
+Give me your introduction,personal
+Who is Mayank,personal
+Describe yourself,personal
+Can you tell me who you are,personal
+Give me a brief introduction about Mayank,personal
+What should I know about you,personal
+Tell me about your background,personal
+Describe your personality,personal
+Can you share your personal introduction,personal
+I want to know about you,personal
+Who am I talking to,personal
+Introduce Mayank to me,personal
