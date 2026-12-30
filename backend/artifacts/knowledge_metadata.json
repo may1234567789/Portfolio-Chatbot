@@ -1,0 +1,52 @@
+[
+    {
+        "id": "profile_1",
+        "category": "personal",
+        "text": "Mayank is a Computer Science and Engineering student pursuing a Bachelor of Technology degree at Lovely Professional University. He is interested in software development, artificial intelligence, machine learning, and building practical technology projects."
+    },
+    {
+        "id": "education_1",
+        "category": "education",
+        "text": "Mayank is pursuing B.Tech in Computer Science and Engineering at Lovely Professional University, Punjab, India."
+    },
+    {
+        "id": "skills_1",
+        "category": "programming",
+        "text": "Mayank has worked with Python, Java, C++, JavaScript, HTML, CSS, and SQL. He has experience with programming fundamentals, data structures, algorithms, and web development."
+    },
+    {
+        "id": "skills_2",
+        "category": "machine_learning",
+        "text": "Mayank has explored machine learning using Python, Scikit-learn, Pandas, NumPy, Matplotlib, and Seaborn. His learning includes Logistic Regression, Decision Trees, KMeans clustering, data preprocessing, feature scaling, and model evaluation."
+    },
+    {
+        "id": "skills_3",
+        "category": "web_development",
+        "text": "Mayank has worked with HTML, CSS, JavaScript, React, Node.js, Express.js, EJS, and MongoDB for frontend and backend web development."
+    },
+    {
+        "id": "project_1",
+        "category": "projects",
+        "text": "Mayank developed a Real-Time Process Monitoring Dashboard using Python, PyQt5, psutil, and Matplotlib. The application monitors system resources such as CPU usage, memory utilization, and running processes through a graphical interface."
+    },
+    {
+        "id": "project_2",
+        "category": "projects",
+        "text": "Mayank worked on an environmental prediction project involving weather information and machine learning. The project explored environmental parameters such as air quality, humidity, and weather data using the OpenWeather API."
+    },
+    {
+        "id": "project_3",
+        "category": "projects",
+        "text": "Mayank developed a Virtual Herbal Garden website using HTML, CSS, and JavaScript to present information about medicinal plants."
+    },
+    {
+        "id": "project_4",
+        "category": "projects",
+        "text": "Mayank worked on a React Notes application, an Express and EJS password generator, and a real-time chat application using Socket.IO."
+    },
+    {
+        "id": "certifications_1",
+        "category": "certifications",
+        "text": "Mayank has mentioned a Google Web Development certification and Meta and Amazon internship experiences in his CV. Exact certification and internship details should be verified before publication."
+    }
+]
